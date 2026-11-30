@@ -3,7 +3,7 @@ trade_id: 1
 slug: "001-nzdusd-put"
 title: "#001 NZD/USD 看空"
 opened_at: "2026-11-11"
-status: "OPEN"
+status: "CLOSED"
 ---
 
 ## 推导链
