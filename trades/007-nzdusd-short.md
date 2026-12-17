@@ -3,7 +3,7 @@ trade_id: 7
 slug: "007-nzdusd-short"
 title: "#007 NZD/USD 空单（高利率反身性与周线破位底仓）"
 opened_at: "2026-11-27"
-status: "OPEN"
+status: "CLOSED"
 ---
 
 ## 推导链
