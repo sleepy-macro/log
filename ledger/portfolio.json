@@ -4,8 +4,8 @@
   "chain_id": 42161,
   "eas_contract": "0xbD75f629A22Dc1ceD33dDA0b68c546A1c035c458",
   "initial_nav_usd": 10000.0,
-  "cash_usd": 12971.84,
-  "positions_value_usd": 536.76,
+  "cash_usd": 12435.77,
+  "positions_value_usd": 1072.83,
   "current_nav_usd": 13508.6,
   "open_positions": [
     {
@@ -21,8 +21,22 @@
       "fill_time": "2026-12-28 17:00:17+08:00",
       "cost_usd": 536.76,
       "market_value_usd": 536.76
+    },
+    {
+      "trade_id": 11,
+      "side": "SHORT",
+      "exchange": "FX",
+      "symbol": "NZDJPY",
+      "underlying": "NZDJPY",
+      "instrument": "FX",
+      "multiplier": 100000,
+      "contracts": 1.0,
+      "entry_price": 87.25,
+      "fill_time": "2026-12-30 08:19:15+08:00",
+      "cost_usd": 536.07,
+      "market_value_usd": 536.07
     }
   ],
-  "total_trades": 10,
-  "latest_trade_hash": "0x772dfe9c638e25456c3044afd32198a065fbceb0218dec8441515fe800c461c2"
+  "total_trades": 11,
+  "latest_trade_hash": "0xbef155b4e391dfb36bfb9e8024fdb861036681599dd5317a07334feb6c00aad8"
 }
